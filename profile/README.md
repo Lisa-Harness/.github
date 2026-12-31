@@ -2,7 +2,7 @@
 
 Lisa is an AI agent harness and MCP-based runtime built around an extensible, intent-driven, tool-enabled turn loop.
 
-## But why?
+## Reasons to use it
 
 **An agent that knows what "done" means:**
 The harness (not the model) tracks progress and verifies the work. ✅
